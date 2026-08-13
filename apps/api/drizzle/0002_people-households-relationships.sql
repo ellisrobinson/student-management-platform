@@ -1,0 +1,2 @@
+-- People, households, and adult–learner relationships (org-scoped)
+-- See apps/api/src/database/schema.ts for the full typed model.

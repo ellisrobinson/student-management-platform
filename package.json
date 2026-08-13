@@ -1,0 +1,19 @@
+{
+  "name": "student-management-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-tenant student management platform for leisure providers (portfolio demo).",
+  "engines": { "node": ">=20", "pnpm": ">=9" },
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.0"
+  }
+}
